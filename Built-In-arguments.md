@@ -1,6 +1,6 @@
 # basic
 
-  - [String Argument](https://github.com/mosemister/BukkitCommandSystem/wiki/String-Argument)
+  - [String](https://github.com/mosemister/BukkitCommandSystem/wiki/String-Argument)
   - Integer
   - Double
   - Boolean
