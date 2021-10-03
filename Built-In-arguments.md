@@ -1,4 +1,4 @@
-# basic
+# Basic
 
   - [String](https://github.com/mosemister/BukkitCommandSystem/wiki/String-Argument)
   - Integer
@@ -12,3 +12,11 @@
 # Source
 
   Player
+
+# Operational
+
+  - Permission required
+  - Remaining
+  - Flat Remaining
+  - Mapped
+  
