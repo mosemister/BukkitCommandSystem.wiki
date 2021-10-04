@@ -1,9 +1,7 @@
 # Basic
 
   - [String](https://github.com/mosemister/BukkitCommandSystem/wiki/String-Argument)
-  - Integer
-  - Double
-  - Boolean
+  - [Primitive](https://github.com/mosemister/BukkitCommandSystem/wiki/Primitive-Argument)
 
 # ID based
 
