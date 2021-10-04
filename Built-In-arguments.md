@@ -3,9 +3,9 @@
   - [String](https://github.com/mosemister/BukkitCommandSystem/wiki/String-Argument)
   - [Primitive](https://github.com/mosemister/BukkitCommandSystem/wiki/Primitive-Argument)
 
-# ID based
+# List
 
-  Material
+  - [Any](https://github.com/mosemister/BukkitCommandSystem/wiki/Any-from-List-Argument)
 
 # Source
 
