@@ -7,10 +7,6 @@
 
   - [Any](https://github.com/mosemister/BukkitCommandSystem/wiki/Any-from-List-Argument)
 
-# Source
-
-  Player
-
 # Operational
 
   - Permission required
